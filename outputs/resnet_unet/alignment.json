@@ -1,0 +1,7 @@
+{
+  "train_pairs_checked": 983,
+  "raw_both_endpoints": 823,
+  "matched_overlap": 0.6305844653758734,
+  "shuffled_overlap": 0.30847840539379784,
+  "strongest_depth_edge_pixels": 509919
+}

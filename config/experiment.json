@@ -1,0 +1,6 @@
+{
+  "width": 128, "height": 96, "seed": 42, "block_size": 32,
+  "channels": [16, 32, 64, 128], "batch_size": 32,
+  "epochs": 16, "learning_rates": [0.001, 0.0003],
+  "weight_decay": 0.0001
+}

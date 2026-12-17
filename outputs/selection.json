@@ -1,0 +1,9 @@
+{
+  "rmse": 56.98169312386257,
+  "lr": 0.001,
+  "epoch": 10,
+  "device": "cpu",
+  "hardware": "CPU",
+  "parameters": 488001,
+  "torch": "2.7.1+cpu"
+}
